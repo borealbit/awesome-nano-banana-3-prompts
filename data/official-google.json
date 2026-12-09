@@ -2,7 +2,7 @@
   "description": "Official Google Nano Banana 3 prompts and example cases collected from Google DeepMind, Google Cloud Blog, Gemini API docs, and the Google Gemini cookbook. Single source for the 🏛️ Official Google Examples section of README.md.",
   "model": "Nano Banana 3",
   "collected_at": "2026-12-09",
-  "count": 22,
+  "count": 31,
   "entries": [
     {
       "id": "G-01",
@@ -381,6 +381,169 @@
       "output_images": [],
       "model": "Nano Banana 3",
       "commit_group": "b"
+    },
+    {
+      "id": "G-23",
+      "title": "Rain-slicked street photo with “STYLE” bubble lettering",
+      "prompt": "Grainy street photography. A woman in large dark sunglasses strides down a rain-slicked city sidewalk in late afternoon, dark overcoat with the collar up, scarf trailing. Shot on a 35mm lens at chest height with a slow panned exposure. She sits left of frame, walking into open space. Large white pillowy bubble lines curve around her to trace her silhouette. Along the lines, the word STYLE appears once along her silhouette in the same inflated white bubble lettering.",
+      "feature": "Image generation",
+      "source_name": "Google Cloud Blog — Developer's guide to Nano Banana 3",
+      "source_url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3",
+      "source_section": "Image generation",
+      "output_images": [
+        "assets/official/cloud-devs-fig01-Image-Gen.jpg"
+      ],
+      "output_image_alt": "Official figure 01-Image-Gen",
+      "prompt_only": false,
+      "input_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "c"
+    },
+    {
+      "id": "G-24",
+      "title": "Die-cut sticker of a rocket launching (transparent background)",
+      "prompt": "A die-cut sticker of a rocket launching",
+      "feature": "Transparent backgrounds",
+      "source_name": "Google Cloud Blog — Developer's guide to Nano Banana 3",
+      "source_url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3",
+      "source_section": "Transparent backgrounds",
+      "output_images": [
+        "assets/official/cloud-devs-fig02-Sticker.jpg"
+      ],
+      "output_image_alt": "Official figure 02-Sticker",
+      "prompt_only": false,
+      "input_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "c"
+    },
+    {
+      "id": "G-25",
+      "title": "Search-grounded typographic flyer for Google Cloud Next 2027",
+      "prompt": "Generate a typographic flyer for Google Cloud Next 2027. Include only the event title, dates, and location, without any additional text, logos, or graphics, rendered in clean white Google Sans text centered against a solid plain black background.",
+      "feature": "Tool use (web + image search)",
+      "source_name": "Google Cloud Blog — Developer's guide to Nano Banana 3",
+      "source_url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3",
+      "source_section": "Tool use for image generation",
+      "output_images": [
+        "assets/official/cloud-devs-fig03-Search.jpg"
+      ],
+      "output_image_alt": "Official figure 03-Search",
+      "prompt_only": false,
+      "input_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "c"
+    },
+    {
+      "id": "G-26",
+      "title": "Search-query graphic from a YouTube video",
+      "prompt": "Generate a graphic of all the search queries in this video. Use a light blue and white color theme.",
+      "feature": "Video-to-image",
+      "source_name": "Google Cloud Blog — Developer's guide to Nano Banana 3",
+      "source_url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3",
+      "source_section": "Reference media › Video-to-image generation",
+      "output_images": [
+        "assets/official/cloud-devs-fig04-Video.jpg"
+      ],
+      "output_image_alt": "Official figure 04-Video",
+      "prompt_only": false,
+      "input_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "c"
+    },
+    {
+      "id": "G-27",
+      "title": "Multi-reference outfit on cardstock with a giant paperclip",
+      "prompt": "Generate an image of a woman wearing white pants, a navy blue shirt, a cropped trench coat, and black boots. She's carrying a black bag. The outline of the woman is cropped against a piece of cardstock with a giant paperclip attached at the top.",
+      "feature": "Multi-reference",
+      "source_name": "Google Cloud Blog — Developer's guide to Nano Banana 3",
+      "source_url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3",
+      "source_section": "Reference media › Multi-reference image generation",
+      "output_images": [
+        "assets/official/cloud-devs-fig05-Ref-Images.jpg"
+      ],
+      "output_image_alt": "Official figure 05-Ref-Images",
+      "prompt_only": false,
+      "input_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "c"
+    },
+    {
+      "id": "G-28",
+      "title": "Seattle Sasquatch logo, two-turn chat edit",
+      "prompt": "Professional sports logo for a fictitious Seattle basketball team called the Seattle Sasquatch. A stylized, fierce Bigfoot mascot bursting out from behind a basketball, holding a pine tree. Modern athletic branding, sharp angles, bold clean outlines. Color palette: moss green, cedar brown, and copper. Vector art, athletic typography, isolated on a solid black background.",
+      "turns": [
+        {
+          "turn": 1,
+          "prompt": "Professional sports logo for a fictitious Seattle basketball team called the Seattle Sasquatch. A stylized, fierce Bigfoot mascot bursting out from behind a basketball, holding a pine tree. Modern athletic branding, sharp angles, bold clean outlines. Color palette: moss green, cedar brown, and copper. Vector art, athletic typography, isolated on a solid black background."
+        },
+        {
+          "turn": 2,
+          "prompt": "Change the tree to an umbrella."
+        }
+      ],
+      "feature": "Chat-based iterative editing",
+      "source_name": "Google Cloud Blog — Developer's guide to Nano Banana 3",
+      "source_url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3",
+      "source_section": "Image editing › Chat-based iterative editing with text descriptions",
+      "output_images": [
+        "assets/official/cloud-devs-fig06-Chat.jpg"
+      ],
+      "output_image_alt": "Official figure 06-Chat",
+      "prompt_only": false,
+      "input_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "c"
+    },
+    {
+      "id": "G-29",
+      "title": "Mask edit: royal blue leather stripes with emerald centers",
+      "prompt": "Add vertical royal blue leather stripes with a narrower emerald green stripe centered inside each.",
+      "feature": "Mask-based editing",
+      "source_name": "Google Cloud Blog — Developer's guide to Nano Banana 3",
+      "source_url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3",
+      "source_section": "Image editing › Mask-based editing",
+      "output_images": [
+        "assets/official/cloud-devs-fig07-Mask.jpg"
+      ],
+      "output_image_alt": "Official figure 07-Mask",
+      "prompt_only": false,
+      "input_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "c"
+    },
+    {
+      "id": "G-30",
+      "title": "Decompose the layers in an apartment-room image",
+      "prompt": "Decompose the layers in this image.",
+      "feature": "Layer decomposition",
+      "source_name": "Google Cloud Blog — Developer's guide to Nano Banana 3",
+      "source_url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3",
+      "source_section": "Image editing › Layer decomposition",
+      "output_images": [
+        "assets/official/cloud-devs-fig08-Layers.jpg"
+      ],
+      "output_image_alt": "Official figure 08-Layers",
+      "prompt_only": false,
+      "input_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "c"
+    },
+    {
+      "id": "G-31",
+      "title": "VIBE magazine winter cover as an editable layered SVG",
+      "prompt": "Generate a winter issue cover for VIBE magazine based on the style guide. The cover should feature a sketch illustration of a person wearing a winter coat. Aside from the VIBE title, include only these two subtitles with no other text: WARMTH MEETS WILD: Winter's New Palette and BOLD & BEAUTIFUL: The Return of Statement Patterns.",
+      "feature": "Editable layered SVG",
+      "source_name": "Google Cloud Blog — Developer's guide to Nano Banana 3",
+      "source_url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3",
+      "source_section": "Image editing › Editable layered SVG",
+      "output_images": [
+        "assets/official/cloud-devs-fig09-SVG.jpg"
+      ],
+      "output_image_alt": "Official figure 09-SVG",
+      "prompt_only": false,
+      "input_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "c"
     }
   ]
 }

@@ -21,8 +21,9 @@ Maintained by **[Borealbit](https://borealbit.com)**.
 
 - **[Google DeepMind — Nano Banana 3 model page](#deepmind)** — 7 entries (7 with official images)
 - **[Google Cloud Blog — The ultimate Nano Banana 3 prompting guide](#cloud-prompting-guide)** — 15 entries (14 with official images)
+- **[Google Cloud Blog — Developer's guide to Nano Banana 3](#cloud-developers-guide)** — 9 entries (9 with official images)
 
-**Total: 22 official entries.**
+**Total: 31 official entries.**
 
 | # | Example | Capability | Official image |
 | --- | --- | --- | :---: |
@@ -48,6 +49,15 @@ Maintained by **[Borealbit](https://borealbit.com)**.
 | [G-20](#g-20-localize-a-cloud-platform-slide-into-spanish) | Localize a cloud platform slide into Spanish | Localization | ✅ |
 | [G-21](#g-21-search-grounded-bean-to-bar-process-slide) | Search-grounded “BEAN TO BAR” process slide | 8K and real-world grounding | ✅ |
 | [G-22](#g-22-summarize-a-pdf-into-an-executive-slide) | Summarize a PDF into an executive slide | 8K and real-world grounding | — |
+| [G-23](#g-23-rain-slicked-street-photo-with-style-bubble-lettering) | Rain-slicked street photo with “STYLE” bubble lettering | Image generation | ✅ |
+| [G-24](#g-24-die-cut-sticker-of-a-rocket-launching-transparent-background) | Die-cut sticker of a rocket launching (transparent background) | Transparent backgrounds | ✅ |
+| [G-25](#g-25-search-grounded-typographic-flyer-for-google-cloud-next-2027) | Search-grounded typographic flyer for Google Cloud Next 2027 | Tool use (web + image search) | ✅ |
+| [G-26](#g-26-search-query-graphic-from-a-youtube-video) | Search-query graphic from a YouTube video | Video-to-image | ✅ |
+| [G-27](#g-27-multi-reference-outfit-on-cardstock-with-a-giant-paperclip) | Multi-reference outfit on cardstock with a giant paperclip | Multi-reference | ✅ |
+| [G-28](#g-28-seattle-sasquatch-logo-two-turn-chat-edit) | Seattle Sasquatch logo, two-turn chat edit | Chat-based iterative editing | ✅ |
+| [G-29](#g-29-mask-edit-royal-blue-leather-stripes-with-emerald-centers) | Mask edit: royal blue leather stripes with emerald centers | Mask-based editing | ✅ |
+| [G-30](#g-30-decompose-the-layers-in-an-apartment-room-image) | Decompose the layers in an apartment-room image | Layer decomposition | ✅ |
+| [G-31](#g-31-vibe-magazine-winter-cover-as-an-editable-layered-svg) | VIBE magazine winter cover as an editable layered SVG | Editable layered SVG | ✅ |
 
 <a id="deepmind"></a>
 
@@ -649,6 +659,263 @@ _No official output image published for this prompt._
 - **Source:** [Google Cloud Blog — The ultimate Nano Banana 3 prompting guide](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) · Prompting frameworks for new capabilities › 7. 8K output and real-world grounding › Video or PDF
 - **Capability:** 8K and real-world grounding
 - **Images:** none published (prompt only)
+- **Model:** Nano Banana 3
+
+---
+
+<a id="cloud-developers-guide"></a>
+
+### 📍 Google Cloud Blog — Developer's guide to Nano Banana 3
+
+Source: [https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3)
+
+The “Direct upsampling” section has no text prompt, so it is not listed.
+
+### G-23: Rain-slicked street photo with “STYLE” bubble lettering
+
+![Official](https://img.shields.io/badge/Official-Google%20Example-4285F4)
+
+#### 📝 Prompt
+
+```text
+Grainy street photography. A woman in large dark sunglasses strides down a rain-slicked city sidewalk in late afternoon, dark overcoat with the collar up, scarf trailing. Shot on a 35mm lens at chest height with a slow panned exposure. She sits left of frame, walking into open space. Large white pillowy bubble lines curve around her to trace her silhouette. Along the lines, the word STYLE appears once along her silhouette in the same inflated white bubble lettering.
+```
+
+#### 🖼️ Output
+
+<div align="center">
+<img src="assets/official/cloud-devs-fig01-Image-Gen.jpg" width="700" alt="Official Google example image (G-23)">
+</div>
+
+<sub>Image: Official figure 01-Image-Gen</sub>
+
+#### 📌 Details
+
+- **Source:** [Google Cloud Blog — Developer's guide to Nano Banana 3](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · Image generation
+- **Capability:** Image generation
+- **Images:** official figure shown above
+- **Model:** Nano Banana 3
+
+---
+
+### G-24: Die-cut sticker of a rocket launching (transparent background)
+
+![Official](https://img.shields.io/badge/Official-Google%20Example-4285F4)
+
+#### 📝 Prompt
+
+```text
+A die-cut sticker of a rocket launching
+```
+
+#### 🖼️ Output
+
+<div align="center">
+<img src="assets/official/cloud-devs-fig02-Sticker.jpg" width="700" alt="Official Google example image (G-24)">
+</div>
+
+<sub>Image: Official figure 02-Sticker</sub>
+
+#### 📌 Details
+
+- **Source:** [Google Cloud Blog — Developer's guide to Nano Banana 3](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · Transparent backgrounds
+- **Capability:** Transparent backgrounds
+- **Images:** official figure shown above
+- **Model:** Nano Banana 3
+
+---
+
+### G-25: Search-grounded typographic flyer for Google Cloud Next 2027
+
+![Official](https://img.shields.io/badge/Official-Google%20Example-4285F4)
+
+#### 📝 Prompt
+
+```text
+Generate a typographic flyer for Google Cloud Next 2027. Include only the event title, dates, and location, without any additional text, logos, or graphics, rendered in clean white Google Sans text centered against a solid plain black background.
+```
+
+#### 🖼️ Output
+
+<div align="center">
+<img src="assets/official/cloud-devs-fig03-Search.jpg" width="700" alt="Official Google example image (G-25)">
+</div>
+
+<sub>Image: Official figure 03-Search</sub>
+
+#### 📌 Details
+
+- **Source:** [Google Cloud Blog — Developer's guide to Nano Banana 3](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · Tool use for image generation
+- **Capability:** Tool use (web + image search)
+- **Images:** official figure shown above
+- **Model:** Nano Banana 3
+
+---
+
+### G-26: Search-query graphic from a YouTube video
+
+![Official](https://img.shields.io/badge/Official-Google%20Example-4285F4)
+
+#### 📝 Prompt
+
+```text
+Generate a graphic of all the search queries in this video. Use a light blue and white color theme.
+```
+
+#### 🖼️ Output
+
+<div align="center">
+<img src="assets/official/cloud-devs-fig04-Video.jpg" width="700" alt="Official Google example image (G-26)">
+</div>
+
+<sub>Image: Official figure 04-Video</sub>
+
+#### 📌 Details
+
+- **Source:** [Google Cloud Blog — Developer's guide to Nano Banana 3](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · Reference media › Video-to-image generation
+- **Capability:** Video-to-image
+- **Images:** official figure shown above
+- **Model:** Nano Banana 3
+
+---
+
+### G-27: Multi-reference outfit on cardstock with a giant paperclip
+
+![Official](https://img.shields.io/badge/Official-Google%20Example-4285F4)
+
+#### 📝 Prompt
+
+```text
+Generate an image of a woman wearing white pants, a navy blue shirt, a cropped trench coat, and black boots. She's carrying a black bag. The outline of the woman is cropped against a piece of cardstock with a giant paperclip attached at the top.
+```
+
+#### 🖼️ Output
+
+<div align="center">
+<img src="assets/official/cloud-devs-fig05-Ref-Images.jpg" width="700" alt="Official Google example image (G-27)">
+</div>
+
+<sub>Image: Official figure 05-Ref-Images</sub>
+
+#### 📌 Details
+
+- **Source:** [Google Cloud Blog — Developer's guide to Nano Banana 3](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · Reference media › Multi-reference image generation
+- **Capability:** Multi-reference
+- **Images:** official figure shown above
+- **Model:** Nano Banana 3
+
+---
+
+### G-28: Seattle Sasquatch logo, two-turn chat edit
+
+![Official](https://img.shields.io/badge/Official-Google%20Example-4285F4)
+
+#### 📝 Prompt — Turn 1
+
+```text
+Professional sports logo for a fictitious Seattle basketball team called the Seattle Sasquatch. A stylized, fierce Bigfoot mascot bursting out from behind a basketball, holding a pine tree. Modern athletic branding, sharp angles, bold clean outlines. Color palette: moss green, cedar brown, and copper. Vector art, athletic typography, isolated on a solid black background.
+```
+
+#### 📝 Prompt — Turn 2
+
+```text
+Change the tree to an umbrella.
+```
+
+#### 🖼️ Output
+
+<div align="center">
+<img src="assets/official/cloud-devs-fig06-Chat.jpg" width="700" alt="Official Google example image (G-28)">
+</div>
+
+<sub>Image: Official figure 06-Chat</sub>
+
+#### 📌 Details
+
+- **Source:** [Google Cloud Blog — Developer's guide to Nano Banana 3](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · Image editing › Chat-based iterative editing with text descriptions
+- **Capability:** Chat-based iterative editing
+- **Images:** official figure shown above
+- **Model:** Nano Banana 3
+
+---
+
+### G-29: Mask edit: royal blue leather stripes with emerald centers
+
+![Official](https://img.shields.io/badge/Official-Google%20Example-4285F4)
+
+#### 📝 Prompt
+
+```text
+Add vertical royal blue leather stripes with a narrower emerald green stripe centered inside each.
+```
+
+#### 🖼️ Output
+
+<div align="center">
+<img src="assets/official/cloud-devs-fig07-Mask.jpg" width="700" alt="Official Google example image (G-29)">
+</div>
+
+<sub>Image: Official figure 07-Mask</sub>
+
+#### 📌 Details
+
+- **Source:** [Google Cloud Blog — Developer's guide to Nano Banana 3](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · Image editing › Mask-based editing
+- **Capability:** Mask-based editing
+- **Images:** official figure shown above
+- **Model:** Nano Banana 3
+
+---
+
+### G-30: Decompose the layers in an apartment-room image
+
+![Official](https://img.shields.io/badge/Official-Google%20Example-4285F4)
+
+#### 📝 Prompt
+
+```text
+Decompose the layers in this image.
+```
+
+#### 🖼️ Output
+
+<div align="center">
+<img src="assets/official/cloud-devs-fig08-Layers.jpg" width="700" alt="Official Google example image (G-30)">
+</div>
+
+<sub>Image: Official figure 08-Layers</sub>
+
+#### 📌 Details
+
+- **Source:** [Google Cloud Blog — Developer's guide to Nano Banana 3](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · Image editing › Layer decomposition
+- **Capability:** Layer decomposition
+- **Images:** official figure shown above
+- **Model:** Nano Banana 3
+
+---
+
+### G-31: VIBE magazine winter cover as an editable layered SVG
+
+![Official](https://img.shields.io/badge/Official-Google%20Example-4285F4)
+
+#### 📝 Prompt
+
+```text
+Generate a winter issue cover for VIBE magazine based on the style guide. The cover should feature a sketch illustration of a person wearing a winter coat. Aside from the VIBE title, include only these two subtitles with no other text: WARMTH MEETS WILD: Winter's New Palette and BOLD & BEAUTIFUL: The Return of Statement Patterns.
+```
+
+#### 🖼️ Output
+
+<div align="center">
+<img src="assets/official/cloud-devs-fig09-SVG.jpg" width="700" alt="Official Google example image (G-31)">
+</div>
+
+<sub>Image: Official figure 09-SVG</sub>
+
+#### 📌 Details
+
+- **Source:** [Google Cloud Blog — Developer's guide to Nano Banana 3](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · Image editing › Editable layered SVG
+- **Capability:** Editable layered SVG
+- **Images:** official figure shown above
 - **Model:** Nano Banana 3
 
 ---
