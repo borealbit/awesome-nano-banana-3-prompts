@@ -22,8 +22,9 @@ Maintained by **[Borealbit](https://borealbit.com)**.
 - **[Google DeepMind — Nano Banana 3 model page](#deepmind)** — 7 entries (7 with official images)
 - **[Google Cloud Blog — The ultimate Nano Banana 3 prompting guide](#cloud-prompting-guide)** — 15 entries (14 with official images)
 - **[Google Cloud Blog — Developer's guide to Nano Banana 3](#cloud-developers-guide)** — 9 entries (9 with official images)
+- **[Gemini API docs — Nano Banana image generation (Nano Banana 3 features)](#gemini-api-features)** — 18 entries (16 with official images)
 
-**Total: 31 official entries.**
+**Total: 49 official entries.**
 
 | # | Example | Capability | Official image |
 | --- | --- | --- | :---: |
@@ -58,6 +59,24 @@ Maintained by **[Borealbit](https://borealbit.com)**.
 | [G-29](#g-29-mask-edit-royal-blue-leather-stripes-with-emerald-centers) | Mask edit: royal blue leather stripes with emerald centers | Mask-based editing | ✅ |
 | [G-30](#g-30-decompose-the-layers-in-an-apartment-room-image) | Decompose the layers in an apartment-room image | Layer decomposition | ✅ |
 | [G-31](#g-31-vibe-magazine-winter-cover-as-an-editable-layered-svg) | VIBE magazine winter cover as an editable layered SVG | Editable layered SVG | ✅ |
+| [G-32](#g-32-photosynthesis-kids-cookbook-infographic-then-translated-to-spanish) | Photosynthesis kids-cookbook infographic, then translated to Spanish | Multi-turn editing | ✅ |
+| [G-33](#g-33-transparent-rgba-steampunk-compass-game-icon) | Transparent RGBA steampunk compass game icon | Transparent RGBA | ✅ |
+| [G-34](#g-34-edit-a-transparent-png-brass-compass-to-verdigris-copper) | Edit a transparent PNG: brass compass to verdigris copper | Transparent RGBA | ✅ |
+| [G-35](#g-35-kyoto-poster-decomposed-into-4-registered-layers) | KYOTO poster decomposed into 4 registered layers | Layer decomposition | ✅ |
+| [G-36](#g-36-studio-scene-mug--eucalyptus-decomposed-into-3-layers) | Studio scene (mug + eucalyptus) decomposed into 3 layers | Layer decomposition | — |
+| [G-37](#g-37-re-composite-swap-the-studio-background-layer) | Re-composite: swap the studio background layer | Layer decomposition | — |
+| [G-38](#g-38-extract-the-red-espresso-machine-onto-transparency) | Extract the red espresso machine onto transparency | Object segmentation | ✅ |
+| [G-39](#g-39-extract-3-living-room-objects-in-one-call) | Extract 3 living-room objects in one call | Object segmentation | ✅ |
+| [G-40](#g-40-red-box-markup-extract-only-the-marked-bottle) | Red-box markup: extract only the marked bottle | Object segmentation | ✅ |
+| [G-41](#g-41-instance-segmentation-color-coded-corn-kernels) | Instance segmentation: color-coded corn kernels | Dense visual perception | ✅ |
+| [G-42](#g-42-monocular-metric-depth-map-rainbow-gradient) | Monocular metric depth map (rainbow gradient) | Dense visual perception | ✅ |
+| [G-43](#g-43-camera-space-3d-surface-normals-of-a-vintage-portrait) | Camera-space 3D surface normals of a vintage portrait | Dense visual perception | ✅ |
+| [G-44](#g-44-paris-jazz-2026-layered-svg-poster) | “PARIS JAZZ 2026” layered SVG poster | Layered SVG | ✅ |
+| [G-45](#g-45-hard-mask-edit-cracked-blue-mug-to-terracotta-mug) | Hard mask edit: cracked blue mug to terracotta mug | Hard mask editing | ✅ |
+| [G-46](#g-46-office-group-photo-from-up-to-14-reference-images) | Office group photo from up to 14 reference images | Multi-reference | ✅ |
+| [G-47](#g-47-search-grounded-5-day-san-francisco-weather-chart) | Search-grounded 5-day San Francisco weather chart | Search grounding | ✅ |
+| [G-48](#g-48-poster-from-a-youtube-video) | Poster from a YouTube video | Video-to-image | ✅ |
+| [G-49](#g-49-da-vinci-style-anatomical-monarch-butterfly-up-to-8k) | Da Vinci-style anatomical Monarch butterfly (up to 8K) | High resolution (up to 8K) | ✅ |
 
 <a id="deepmind"></a>
 
@@ -915,6 +934,509 @@ Generate a winter issue cover for VIBE magazine based on the style guide. The co
 
 - **Source:** [Google Cloud Blog — Developer's guide to Nano Banana 3](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) · Image editing › Editable layered SVG
 - **Capability:** Editable layered SVG
+- **Images:** official figure shown above
+- **Model:** Nano Banana 3
+
+---
+
+<a id="gemini-api-features"></a>
+
+### 📍 Gemini API docs — Nano Banana image generation (Nano Banana 3 features)
+
+Source: [https://ai.google.dev/gemini-api/docs/image-generation](https://ai.google.dev/gemini-api/docs/image-generation)
+
+### G-32: Photosynthesis kids-cookbook infographic, then translated to Spanish
+
+![Official](https://img.shields.io/badge/Official-Google%20Example-4285F4)
+
+#### 📝 Prompt — Turn 1
+
+```text
+Create a vibrant infographic that explains photosynthesis as if it were a recipe for a plant's favorite food. Show the "ingredients" (sunlight, water, CO2) and the "finished dish" (sugar/energy). The style should be like a page from a colorful kids' cookbook, suitable for a 4th grader.
+```
+
+#### 📝 Prompt — Turn 2
+
+```text
+Update this infographic to be in Spanish. Do not change any other elements of the image.
+```
+
+#### 🖼️ Output
+
+<div align="center">
+
+**Turn 1 output**
+
+<img src="assets/official/g-32-apidocs-1.jpg" width="700" alt="Turn 1 output — official Google example image (G-32)">
+
+**Turn 2 output (Spanish)**
+
+<img src="assets/official/g-32-apidocs-2.jpg" width="700" alt="Turn 2 output (Spanish) — official Google example image (G-32)">
+
+</div>
+
+<sub>Image: AI-generated infographic about photosynthesis / AI-generated infographic of photosynthesis in Spanish</sub>
+
+#### 📌 Details
+
+- **Source:** [Gemini API docs — Nano Banana image generation](https://ai.google.dev/gemini-api/docs/image-generation#multi-turn-image-editing) · Features of Nano Banana › Multi-turn image editing
+- **Capability:** Multi-turn editing
+- **Images:** official figure shown above
+- **Model:** Nano Banana 3
+
+---
+
+### G-33: Transparent RGBA steampunk compass game icon
+
+![Official](https://img.shields.io/badge/Official-Google%20Example-4285F4)
+
+#### 📝 Prompt
+
+```text
+A brass steampunk compass game icon with crisp silhouette edges, zero white outline, zero outer glow, and zero drop shadow.
+```
+
+#### 🖼️ Output
+
+<div align="center">
+<img src="assets/official/g-34-apidocs-1.jpg" width="700" alt="Official Google example image (G-33)">
+</div>
+
+<sub>Image: Generated transparent RGBA steampunk compass icon on a checkerboard background on the left, edited into weathered verdigris copper with the silhouette and alpha channel preserved on the right</sub>
+
+<sub>Shared official figure: left = this generated transparent RGBA icon, right = the edited verdigris version (see G-34).</sub>
+
+#### 📌 Details
+
+- **Source:** [Gemini API docs — Nano Banana image generation](https://ai.google.dev/gemini-api/docs/image-generation#generate-transparent-asset) · Features of Nano Banana › Generate a transparent RGBA asset
+- **Capability:** Transparent RGBA
+- **Images:** official figure shown above
+- **Model:** Nano Banana 3
+- **Note:** Also in the Google Gemini cookbook (“Native transparency (RGBA PNG)”), same text.
+
+---
+
+### G-34: Edit a transparent PNG: brass compass to verdigris copper
+
+![Official](https://img.shields.io/badge/Official-Google%20Example-4285F4)
+
+#### 📝 Prompt
+
+```text
+Turn the brass into weathered verdigris copper. Keep the original silhouette and transparency intact.
+```
+
+#### 🖼️ Output
+
+<div align="center">
+<img src="assets/official/g-34-apidocs-1.jpg" width="700" alt="Official Google example image (G-34)">
+</div>
+
+<sub>Image: Generated transparent RGBA steampunk compass icon on a checkerboard background on the left, edited into weathered verdigris copper with the silhouette and alpha channel preserved on the right</sub>
+
+#### 📌 Details
+
+- **Source:** [Gemini API docs — Nano Banana image generation](https://ai.google.dev/gemini-api/docs/image-generation#edit-transparent-png) · Features of Nano Banana › Edit an existing transparent PNG
+- **Capability:** Transparent RGBA
+- **Images:** official figure shown above
+- **Model:** Nano Banana 3
+
+---
+
+### G-35: KYOTO poster decomposed into 4 registered layers
+
+![Official](https://img.shields.io/badge/Official-Google%20Example-4285F4)
+
+#### 📝 Prompt
+
+```text
+Decompose this image into 4 separate full-canvas registered layers, keeping every element at its EXACT original pixel coordinates and scale (do not re-center, enlarge, or crop any layer): (1) the clean, fully inpainted background with all foreground subjects and text removed, (2) the vermilion torii gate isolated at its exact original position and size on a transparent background, (3) the calico cat and stone lantern isolated at their exact original position and size on a transparent background, and (4) the 'KYOTO' title lettering isolated at its exact original position and size on a transparent background.
+```
+
+#### 🖼️ Output
+
+<div align="center">
+<img src="assets/official/g-35-apidocs-1.jpg" width="700" alt="Official Google example image (G-35)">
+</div>
+
+<sub>Image: Kyoto travel poster decomposed into 4 full-canvas PNG layers: Layer 0 inpainted opaque RGB background, Layer 1 transparent RGBA torii gate midground, Layer 2 transparent RGBA sitting cat foreground, and Layer 3 transparent RGBA title lettering and frame</sub>
+
+#### 📌 Details
+
+- **Source:** [Gemini API docs — Nano Banana image generation](https://ai.google.dev/gemini-api/docs/image-generation#decompose-poster-layers) · Features of Nano Banana › Decompose a poster or graphic layout
+- **Capability:** Layer decomposition
+- **Images:** official figure shown above
+- **Model:** Nano Banana 3
+- **Note:** Also in the Google Gemini cookbook (“Decompose an existing photo into transparent layers”), same text.
+
+---
+
+### G-36: Studio scene (mug + eucalyptus) decomposed into 3 layers
+
+![Official](https://img.shields.io/badge/Official-Google%20Example-4285F4)
+
+#### 📝 Prompt
+
+```text
+Decompose this studio photo into 3 separate full-canvas registered layers, keeping every element at its exact original pixel coordinates and scale (do not re-center, enlarge, or crop any layer): (1) the clean, fully inpainted studio tabletop and backdrop with the mug and eucalyptus removed, (2) the ceramic coffee mug with its soft contact shadow isolated on a transparent background, and (3) the foreground eucalyptus sprig prop isolated on a transparent background.
+```
+
+#### 🖼️ Output
+
+_No official output image published for this prompt._
+
+#### 📌 Details
+
+- **Source:** [Gemini API docs — Nano Banana image generation](https://ai.google.dev/gemini-api/docs/image-generation#decompose-scene-layers) · Features of Nano Banana › Decompose a product or studio scene
+- **Capability:** Layer decomposition
+- **Images:** none published (prompt only)
+- **Model:** Nano Banana 3
+
+---
+
+### G-37: Re-composite: swap the studio background layer
+
+![Official](https://img.shields.io/badge/Official-Google%20Example-4285F4)
+
+#### 📝 Prompt
+
+```text
+Replace the studio tabletop and backdrop with a warm sunlit travertine marble counter and soft morning window light. Keep the camera angle and tabletop horizon line identical.
+```
+
+#### 🖼️ Output
+
+_No official output image published for this prompt._
+
+#### 📌 Details
+
+- **Source:** [Gemini API docs — Nano Banana image generation](https://ai.google.dev/gemini-api/docs/image-generation#recomposite-layers) · Features of Nano Banana › Re-composite and swap a single layer
+- **Capability:** Layer decomposition
+- **Images:** none published (prompt only)
+- **Model:** Nano Banana 3
+
+---
+
+### G-38: Extract the red espresso machine onto transparency
+
+![Official](https://img.shields.io/badge/Official-Google%20Example-4285F4)
+
+#### 📝 Prompt
+
+```text
+Segment and extract only the red espresso machine onto a transparent background. Keep the object at its original canvas position, scale, lighting, and edge detail. Remove all other objects, shadows on the counter, and background.
+```
+
+#### 🖼️ Output
+
+<div align="center">
+<img src="assets/official/g-38-apidocs-1.jpg" width="700" alt="Official Google example image (G-38)">
+</div>
+
+<sub>Image: Kitchen counter photo on the left and the extracted red espresso machine isolated onto a transparent checkerboard RGBA PNG at its original canvas position on the right</sub>
+
+#### 📌 Details
+
+- **Source:** [Gemini API docs — Nano Banana image generation](https://ai.google.dev/gemini-api/docs/image-generation#segment-single-object) · Features of Nano Banana › Extract a single object
+- **Capability:** Object segmentation
+- **Images:** official figure shown above
+- **Model:** Nano Banana 3
+
+---
+
+### G-39: Extract 3 living-room objects in one call
+
+![Official](https://img.shields.io/badge/Official-Google%20Example-4285F4)
+
+#### 📝 Prompt
+
+```text
+Extract 3 separate full-canvas transparent cutouts from this image, returning one image per object in order: (1) the mustard velvet armchair, (2) the ceramic floor lamp on the right, and (3) the potted monstera plant. Keep each object at its original position and scale on a transparent background.
+```
+
+#### 🖼️ Output
+
+<div align="center">
+<img src="assets/official/g-39-apidocs-1.jpg" width="700" alt="Official Google example image (G-39)">
+</div>
+
+<sub>Image: Living room scene on the left and 3 full-canvas transparent RGBA cutouts returned in a single API call on the right: mustard velvet armchair, ceramic floor lamp, and potted monstera plant</sub>
+
+#### 📌 Details
+
+- **Source:** [Gemini API docs — Nano Banana image generation](https://ai.google.dev/gemini-api/docs/image-generation#segment-multiple-objects) · Features of Nano Banana › Extract multiple objects in one call
+- **Capability:** Object segmentation
+- **Images:** official figure shown above
+- **Model:** Nano Banana 3
+
+---
+
+### G-40: Red-box markup: extract only the marked bottle
+
+![Official](https://img.shields.io/badge/Official-Google%20Example-4285F4)
+
+#### 📝 Prompt
+
+```text
+Image 1 is the clean original photo. Image 2 has a red box around one specific bottle. Extract ONLY the bottle indicated by the red box from Image 1 onto a transparent background, keeping its original canvas position, scale, and glass highlights. Do not include the red box or any neighboring objects.
+```
+
+#### 🖼️ Output
+
+<div align="center">
+<img src="assets/official/g-40-apidocs-1.jpg" width="700" alt="Official Google example image (G-40)">
+</div>
+
+<sub>Image: Clean shelf photo with five bottles plus a copy annotated with a red box around the center clear glass bottle, producing a transparent RGBA cutout of only the selected bottle without any red markup</sub>
+
+#### 📌 Details
+
+- **Source:** [Gemini API docs — Nano Banana image generation](https://ai.google.dev/gemini-api/docs/image-generation#segment-visual-markup) · Features of Nano Banana › Disambiguate crowded scenes with visual markup
+- **Capability:** Object segmentation
+- **Images:** official figure shown above
+- **Model:** Nano Banana 3
+
+---
+
+### G-41: Instance segmentation: color-coded corn kernels
+
+![Official](https://img.shields.io/badge/Official-Google%20Example-4285F4)
+
+#### 📝 Prompt
+
+```text
+Segment each corn kernel in a distinct solid color, the other pixels will be solid black. No gradients, no borders, just solid colors.
+```
+
+#### 🖼️ Output
+
+<div align="center">
+<img src="assets/official/g-41-apidocs-1.jpg" width="700" alt="Official Google example image (G-41)">
+</div>
+
+<sub>Image: Overhead photo of yellow sweet corn cobs on the left and hundreds of individual corn kernels segmented into distinct flat solid colors on a black background on the right</sub>
+
+#### 📌 Details
+
+- **Source:** [Gemini API docs — Nano Banana image generation](https://ai.google.dev/gemini-api/docs/image-generation#instance-segmentation) · Features of Nano Banana › Instance segmentation
+- **Capability:** Dense visual perception
+- **Images:** official figure shown above
+- **Model:** Nano Banana 3
+
+---
+
+### G-42: Monocular metric depth map (rainbow gradient)
+
+![Official](https://img.shields.io/badge/Official-Google%20Example-4285F4)
+
+#### 📝 Prompt
+
+```text
+Produce a metric depth map of this image using a continuous rainbow gradient: black at 0m, dark red at 0.38m, red at 0.80m, orange at 1.28m, yellow at 1.83m, yellow-green at 2.47m, green at 3.23m, aquamarine at 4.14m, cyan at 5.28m, sky blue at 6.73m, blue at 8.71m, violet at 11.6m, magenta at 16.5m, pink at 27.4m, pale pink at 50m, and white at infinity. Blend depth smoothly without original colors, textures, or shadows. For transparent surfaces like glass, ignore them and predict the depth of the scene behind them.
+```
+
+#### 🖼️ Output
+
+<div align="center">
+<img src="assets/official/g-42-apidocs-1.jpg" width="700" alt="Official Google example image (G-42)">
+</div>
+
+<sub>Image: Hotel room sliding glass window input on the left, through-glass metric depth showing the outdoor deck and river in the center, and first-surface metric depth stopping at the glass plane on the right</sub>
+
+#### 📌 Details
+
+- **Source:** [Gemini API docs — Nano Banana image generation](https://ai.google.dev/gemini-api/docs/image-generation#monocular-metric-depth) · Features of Nano Banana › Monocular metric depth estimation
+- **Capability:** Dense visual perception
+- **Images:** official figure shown above
+- **Model:** Nano Banana 3
+
+---
+
+### G-43: Camera-space 3D surface normals of a vintage portrait
+
+![Official](https://img.shields.io/badge/Official-Google%20Example-4285F4)
+
+#### 📝 Prompt
+
+```text
+Generate a camera-space 3D surface normal map aligned 1:1 with every pixel of this image (+x right, +y up, +z toward viewer; R = (1 - nx)/2 * 255, G = (1 + ny)/2 * 255, B = (1 + nz)/2 * 255): camera-facing (+Z) is light blue (128, 128, 255), left-facing (-X) is pinkish red (255, 128, 128), right-facing (+X) is teal (0, 128, 128), upward-facing (+Y) is light green (128, 255, 128), downward-facing (-Y) is purple (128, 0, 128), tilted up+camera is pale cyan (128, 218, 218), tilted left+camera is orchid pink (218, 128, 218), and tilted right+camera is medium blue (37, 128, 218), blending smoothly across curves while stripping away all lighting, shadows, and textures. Ignore the paper cracks and creases, and predict the 3D surface normals of the person depicted in the photograph.
+```
+
+#### 🖼️ Output
+
+<div align="center">
+<img src="assets/official/g-43-apidocs-1.jpg" width="700" alt="Official Google example image (G-43)">
+</div>
+
+<sub>Image: Crumpled cracked vintage portrait photo on the left, smooth 3D surface normals of the depicted person in the center, and flat light-blue normals of only the creased paper sheet on the right</sub>
+
+#### 📌 Details
+
+- **Source:** [Gemini API docs — Nano Banana image generation](https://ai.google.dev/gemini-api/docs/image-generation#surface-normals) · Features of Nano Banana › Camera-space 3D surface normals
+- **Capability:** Dense visual perception
+- **Images:** official figure shown above
+- **Model:** Nano Banana 3
+
+---
+
+### G-44: “PARIS JAZZ 2026” layered SVG poster
+
+![Official](https://img.shields.io/badge/Official-Google%20Example-4285F4)
+
+#### 📝 Prompt
+
+```text
+A minimalist mid-century modern poster for a jazz festival in Paris, bold geometric saxophone silhouette, warm terracotta, navy, and cream palette, clean title 'PARIS JAZZ 2026'.
+```
+
+#### 🖼️ Output
+
+<div align="center">
+<img src="assets/official/g-44-apidocs-1.jpg" width="700" alt="Official Google example image (G-44)">
+</div>
+
+<sub>Image: Layered SVG poster generated with task svg_layering showing a mid-century modern geometric saxophone in terracotta, navy, and cream with editable PARIS JAZZ 2026 vector typography</sub>
+
+#### 📌 Details
+
+- **Source:** [Gemini API docs — Nano Banana image generation](https://ai.google.dev/gemini-api/docs/image-generation#svg-layering) · Features of Nano Banana › Layered SVG generation
+- **Capability:** Layered SVG
+- **Images:** official figure shown above
+- **Model:** Nano Banana 3
+- **Note:** Also in the Google Gemini cookbook (“Editable layered SVG generation”), same text.
+
+---
+
+### G-45: Hard mask edit: cracked blue mug to terracotta mug
+
+![Official](https://img.shields.io/badge/Official-Google%20Example-4285F4)
+
+#### 📝 Prompt
+
+```text
+Replace the cracked blue mug inside the masked area with a matte terracotta ceramic mug with a carved leaf pattern, matching the soft workshop lighting.
+```
+
+#### 🖼️ Output
+
+<div align="center">
+<img src="assets/official/g-45-apidocs-1.jpg" width="700" alt="Official Google example image (G-45)">
+</div>
+
+<sub>Image: Hard mask-based editing example showing the original cracked blue mug on the left, the binary white-on-black PNG mask in the center, and the edited matte terracotta ceramic mug on the right with unmasked pixels preserved</sub>
+
+#### 📌 Details
+
+- **Source:** [Gemini API docs — Nano Banana image generation](https://ai.google.dev/gemini-api/docs/image-generation#hard-mask-editing) · Features of Nano Banana › Hard mask-based editing
+- **Capability:** Hard mask editing
+- **Images:** official figure shown above
+- **Model:** Nano Banana 3
+
+---
+
+### G-46: Office group photo from up to 14 reference images
+
+![Official](https://img.shields.io/badge/Official-Google%20Example-4285F4)
+
+#### 📝 Prompt
+
+```text
+An office group photo of these people, they are making funny faces.
+```
+
+#### 🖼️ Output
+
+<div align="center">
+<img src="assets/official/g-46-apidocs-1.jpg" width="700" alt="Official Google example image (G-46)">
+</div>
+
+<sub>Image: AI-generated office group photo</sub>
+
+#### 📌 Details
+
+- **Source:** [Gemini API docs — Nano Banana image generation](https://ai.google.dev/gemini-api/docs/image-generation#use-14-images) · Features of Nano Banana › Use up to 14 reference images
+- **Capability:** Multi-reference
+- **Images:** official figure shown above
+- **Model:** Nano Banana 3
+
+---
+
+### G-47: Search-grounded 5-day San Francisco weather chart
+
+![Official](https://img.shields.io/badge/Official-Google%20Example-4285F4)
+
+#### 📝 Prompt
+
+```text
+Visualize the current weather forecast for the next 5 days in San Francisco as a clean, modern weather chart. Add a visual on what I should wear each day
+```
+
+#### 🖼️ Output
+
+<div align="center">
+<img src="assets/official/g-47-apidocs-1.jpg" width="700" alt="Official Google example image (G-47)">
+</div>
+
+<sub>Image: AI-generated five day weather chart for San Francisco</sub>
+
+#### 📌 Details
+
+- **Source:** [Gemini API docs — Nano Banana image generation](https://ai.google.dev/gemini-api/docs/image-generation#use-with-grounding) · Features of Nano Banana › Grounding with Google Search
+- **Capability:** Search grounding
+- **Images:** official figure shown above
+- **Model:** Nano Banana 3
+
+---
+
+### G-48: Poster from a YouTube video
+
+![Official](https://img.shields.io/badge/Official-Google%20Example-4285F4)
+
+#### 📝 Prompt
+
+```text
+Generate a poster image that captures the key themes of this video.
+```
+
+#### 🖼️ Output
+
+<div align="center">
+<img src="assets/official/g-48-apidocs-1.jpg" width="700" alt="Official Google example image (G-48)">
+</div>
+
+<sub>Image: AI-generated infographic from a youtube video</sub>
+
+#### 📌 Details
+
+- **Source:** [Gemini API docs — Nano Banana image generation](https://ai.google.dev/gemini-api/docs/image-generation#video-to-image) · Features of Nano Banana › Video-to-image generation (Nano Banana 3, Nano Banana 2.1, 3.1 Flash, and 3.1 Flash Lite)
+- **Capability:** Video-to-image
+- **Images:** official figure shown above
+- **Model:** Nano Banana 3
+
+---
+
+### G-49: Da Vinci-style anatomical Monarch butterfly (up to 8K)
+
+![Official](https://img.shields.io/badge/Official-Google%20Example-4285F4)
+
+#### 📝 Prompt
+
+```text
+Da Vinci style anatomical sketch of a dissected Monarch butterfly. Detailed drawings of the head, wings, and legs on textured parchment with notes in English.
+```
+
+#### 🖼️ Output
+
+<div align="center">
+<img src="assets/official/g-49-apidocs-1.jpg" width="700" alt="Official Google example image (G-49)">
+</div>
+
+<sub>Image: AI-generated Da Vinci style anatomical sketch of a dissected Monarch butterfly.</sub>
+
+#### 📌 Details
+
+- **Source:** [Gemini API docs — Nano Banana image generation](https://ai.google.dev/gemini-api/docs/image-generation#generate-4k-images) · Features of Nano Banana › Generate images up to 8K resolution
+- **Capability:** High resolution (up to 8K)
 - **Images:** official figure shown above
 - **Model:** Nano Banana 3
 
