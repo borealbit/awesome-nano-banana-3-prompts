@@ -2,7 +2,7 @@
   "description": "Official Google Nano Banana 3 prompts and example cases collected from Google DeepMind, Google Cloud Blog, Gemini API docs, and the Google Gemini cookbook. Single source for the 🏛️ Official Google Examples section of README.md.",
   "model": "Nano Banana 3",
   "collected_at": "2026-12-09",
-  "count": 7,
+  "count": 22,
   "entries": [
     {
       "id": "G-01",
@@ -129,6 +129,258 @@
       "input_images": [],
       "model": "Nano Banana 3",
       "commit_group": "a"
+    },
+    {
+      "id": "G-08",
+      "title": "Prompt edit: reupholster a cobalt sofa in terracotta bouclé",
+      "prompt": "Reupholster the cobalt sofa in this Milanese design gallery in warm terracotta bouclé (#C86D49) and swap the green marble plinth for honed travertine. Keep the amber Murano glass lamp, glass vessels, terrazzo floor, daylight, and camera angle identical.",
+      "feature": "Precise edits",
+      "source_name": "Google Cloud Blog — The ultimate Nano Banana 3 prompting guide",
+      "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+      "source_section": "Prompting frameworks for new capabilities › 1. Precise edits: prompt, sketch, or mask › Prompt edit",
+      "output_images": [
+        "assets/official/cloud-guide-fig02.jpg"
+      ],
+      "output_image_alt": "Figure 02 (column 1 “Prompt”): before/after of the prompt-only edit",
+      "prompt_only": false,
+      "input_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "b"
+    },
+    {
+      "id": "G-09",
+      "title": "Sketch annotation: move a lounge chair and swap a cube for a floor lamp",
+      "prompt": "Move the cognac leather tubular-chrome lounge chair inside the dashed blue circle across to the sunlit window where the blue arrow points, angled inward toward the coffee table. Replace the wooden cube circled in red with an arched brushed-chrome floor lamp. Remove all drawn marks and match the room's daylight and shadows.",
+      "feature": "Precise edits",
+      "source_name": "Google Cloud Blog — The ultimate Nano Banana 3 prompting guide",
+      "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+      "source_section": "Prompting frameworks for new capabilities › 1. Precise edits: prompt, sketch, or mask › Sketch annotation",
+      "output_images": [
+        "assets/official/cloud-guide-fig02.jpg"
+      ],
+      "output_image_alt": "Figure 02 (column 2 “Sketch”): annotated input and result",
+      "prompt_only": false,
+      "input_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "b"
+    },
+    {
+      "id": "G-10",
+      "title": "Mask edit: replace masked jeans with a pleated midi skirt",
+      "prompt": "Replace only the masked jeans with the pleated black wool midi skirt from image 2. Keep the leather trench coat, pose, and concrete steps locked.",
+      "feature": "Precise edits",
+      "source_name": "Google Cloud Blog — The ultimate Nano Banana 3 prompting guide",
+      "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+      "source_section": "Prompting frameworks for new capabilities › 1. Precise edits: prompt, sketch, or mask › Mask edit",
+      "output_images": [
+        "assets/official/cloud-guide-fig02.jpg"
+      ],
+      "output_image_alt": "Figure 02 (column 3 “Mask”): masked input, product reference and result",
+      "prompt_only": false,
+      "input_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "b"
+    },
+    {
+      "id": "G-11",
+      "title": "In-place extraction: apparel cutouts from a street-style shot",
+      "prompt": "Extract each apparel item from this candid street-style shot onto a transparent background, reconstructing hidden sections ghost-mannequin style with crisp edges and no cast shadow.",
+      "feature": "Transparent images and cutouts",
+      "source_name": "Google Cloud Blog — The ultimate Nano Banana 3 prompting guide",
+      "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+      "source_section": "Prompting frameworks for new capabilities › 2. Transparent images and cutouts › In-place extraction",
+      "output_images": [
+        "assets/official/cloud-guide-fig03.jpg"
+      ],
+      "output_image_alt": "Figure 03: transparent cutouts extracted from a lifestyle shot",
+      "prompt_only": false,
+      "input_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "b"
+    },
+    {
+      "id": "G-12",
+      "title": "Die-cut sticker: “99.99% UPTIME” cloud badge",
+      "prompt": "Die-cut matte vinyl sticker for a cloud platform: circular Swiss-grid badge in electric cobalt (#1626C7) and white with a vermilion (#FF4D00) dot, reading \"99.99% UPTIME\" and \"GLOBAL CLOUD\", surrounded by a thick even white die-cut contour. Crisp edges, generous margin on all sides, isolated on a transparent background. No cast shadow.",
+      "feature": "Transparent images and cutouts",
+      "source_name": "Google Cloud Blog — The ultimate Nano Banana 3 prompting guide",
+      "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+      "source_section": "Prompting frameworks for new capabilities › 2. Transparent images and cutouts › Die-cut stickers",
+      "output_images": [
+        "assets/official/cloud-guide-fig04.jpg"
+      ],
+      "output_image_alt": "Figure 04: die-cut sticker on transparency",
+      "prompt_only": false,
+      "input_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "b"
+    },
+    {
+      "id": "G-13",
+      "title": "MOTION poster decomposed into 4 aligned layers",
+      "prompt": "Decompose this 16:9 poster into 4 aligned layers on the original canvas: Layer 1 clean inpainted warm plaster wall with the diagonal window shadow; Layer 2 transparent PNG of ONLY the giant bold \"MOTION\" headline with the hidden middle letters \"O\", \"T\", and \"I\" fully restored behind the shoe; Layer 3 transparent PNG of ONLY the floating sculptural running shoe; Layer 4 transparent PNG of the corner metadata text. Keep every layer at its exact original position and size.",
+      "feature": "Layer decomposition",
+      "source_name": "Google Cloud Blog — The ultimate Nano Banana 3 prompting guide",
+      "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+      "source_section": "Prompting frameworks for new capabilities › 3. Layer decomposition › Decompose → instantly re-compose an ad",
+      "output_images": [
+        "assets/official/cloud-guide-fig05.jpg"
+      ],
+      "output_image_alt": "Figure 05: poster decomposed into layers and recomposed",
+      "prompt_only": false,
+      "input_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "b"
+    },
+    {
+      "id": "G-14",
+      "title": "Adventure-game key art decomposed into 4 parallax depth layers",
+      "prompt": "Decompose this 16:9 adventure-game key art into 4 aligned depth layers for 2.5D parallax: Layer 1 clean inpainted golden sky, mountains, and valley with the bridge, traveler, and pine trees removed; Layer 2 transparent PNG of ONLY the ancient sandstone viaduct with the hidden stone arch behind the traveler reconstructed; Layer 3 transparent PNG of ONLY the traveler in the orange cloak and mossy cliff ledge; Layer 4 transparent PNG of ONLY the right-edge foreground pine tree and ferns. Keep exact original positions and scale.",
+      "feature": "Layer decomposition",
+      "source_name": "Google Cloud Blog — The ultimate Nano Banana 3 prompting guide",
+      "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+      "source_section": "Prompting frameworks for new capabilities › 3. Layer decomposition › Decomposed transparent parallax layers",
+      "output_images": [
+        "assets/official/cloud-guide-fig06.jpg"
+      ],
+      "output_image_alt": "Figure 06: key art split into 2.5D parallax layers",
+      "prompt_only": false,
+      "input_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "b"
+    },
+    {
+      "id": "G-15",
+      "title": "New layered ad: “In your own world.” headphone campaign",
+      "prompt": "Turn this editorial portrait wearing over-ear headphones into a layered 16:9 campaign ad with editable vector text layers. Left side in warm white (#FAF5EE) Google Sans Display: \"In your own world.\"; smaller subline beneath: \"Noise-canceling headphones\". Keep the subject, burgundy knit polo, armchair, lamp, vinyl shelves, and warm wood lighting untouched. No other text.",
+      "feature": "Layered SVG with editable text",
+      "source_name": "Google Cloud Blog — The ultimate Nano Banana 3 prompting guide",
+      "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+      "source_section": "Prompting frameworks for new capabilities › 4. Layered SVG with editable text › New layered ad",
+      "output_images": [
+        "assets/official/cloud-guide-fig07.jpg"
+      ],
+      "output_image_alt": "Figure 07: layered SVG examples with editable text",
+      "prompt_only": false,
+      "input_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "b"
+    },
+    {
+      "id": "G-16",
+      "title": "Convert an existing slide into a layered SVG",
+      "prompt": "Rebuild this slide as a layered SVG with live editable text layers for the headline, stat, and labels, keeping the sourdough photograph on its own layer.",
+      "feature": "Layered SVG with editable text",
+      "source_name": "Google Cloud Blog — The ultimate Nano Banana 3 prompting guide",
+      "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+      "source_section": "Prompting frameworks for new capabilities › 4. Layered SVG with editable text › Convert an existing slide",
+      "output_images": [
+        "assets/official/cloud-guide-fig07.jpg"
+      ],
+      "output_image_alt": "Figure 07: layered SVG examples with editable text",
+      "prompt_only": false,
+      "input_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "b"
+    },
+    {
+      "id": "G-17",
+      "title": "Wrap a flat label onto a blank can (HEX ink and text)",
+      "prompt": "Wrap the label from image 2 around the blank aluminum can in image 1 in satin #E2F13B ink with cobalt #1626C7 text, leaving the silver lid exposed and bending the wavy lettering under the water droplets.",
+      "feature": "Brand control (HEX colors, packaging)",
+      "source_name": "Google Cloud Blog — The ultimate Nano Banana 3 prompting guide",
+      "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+      "source_section": "Prompting frameworks for new capabilities › 5. Brand control: exact colors, curved packaging typography, fonts, and localization › Step 1",
+      "output_images": [
+        "assets/official/cloud-guide-fig08.jpg"
+      ],
+      "output_image_alt": "Figure 08: label wrapped onto can and HEX flavor variants",
+      "prompt_only": false,
+      "input_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "b"
+    },
+    {
+      "id": "G-18",
+      "title": "Branch HEX flavor variants and a squeezed can",
+      "prompt": "Branch Tart Cherry (#E62429), Matcha Mint (#25B567), and a finished, popped-tab Wild Berry (#8C52FF) can be heavily squeezed sideways so every letter creases across the crushed metal.",
+      "feature": "Brand control (HEX colors, packaging)",
+      "source_name": "Google Cloud Blog — The ultimate Nano Banana 3 prompting guide",
+      "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+      "source_section": "Prompting frameworks for new capabilities › 5. Brand control: exact colors, curved packaging typography, fonts, and localization › Step 2",
+      "output_images": [
+        "assets/official/cloud-guide-fig08.jpg"
+      ],
+      "output_image_alt": "Figure 08: label wrapped onto can and HEX flavor variants",
+      "prompt_only": false,
+      "input_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "b"
+    },
+    {
+      "id": "G-19",
+      "title": "Reference font matching: “NEXT” and “RISE” headline",
+      "prompt": "Re-set only the headline words \"NEXT\" and \"RISE\" in image 1 to match the heavy slab-serif specimen in image 2, keeping height, color, milestones, and lighting identical.",
+      "feature": "Brand control (fonts)",
+      "source_name": "Google Cloud Blog — The ultimate Nano Banana 3 prompting guide",
+      "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+      "source_section": "Prompting frameworks for new capabilities › 5. Brand control: exact colors, curved packaging typography, fonts, and localization › Reference font matching",
+      "output_images": [
+        "assets/official/cloud-guide-fig09.jpg"
+      ],
+      "output_image_alt": "Figure 09: headline re-set to match a font specimen",
+      "prompt_only": false,
+      "input_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "b"
+    },
+    {
+      "id": "G-20",
+      "title": "Localize a cloud platform slide into Spanish",
+      "prompt": "Localize all English text on this Swiss-grid cloud platform slide into Spanish (\"PLATAFORMA CLOUD · 2026\", \"LANZA MÁS RÁPIDO. CERO CAÍDAS.\", \"12 ms red global · SLA 99.99%\", and the tiny printed \"RED GLOBAL\" label on the white anodized aluminum telemetry dial). Keep the drafting grid, vermilion rotary knob, and studio shadow identical.",
+      "feature": "Localization",
+      "source_name": "Google Cloud Blog — The ultimate Nano Banana 3 prompting guide",
+      "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+      "source_section": "Prompting frameworks for new capabilities › 5. Brand control: exact colors, curved packaging typography, fonts, and localization › Multilingual localization",
+      "output_images": [
+        "assets/official/cloud-guide-fig10.jpg"
+      ],
+      "output_image_alt": "Figure 10: slide localized into Spanish",
+      "prompt_only": false,
+      "input_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "b"
+    },
+    {
+      "id": "G-21",
+      "title": "Search-grounded “BEAN TO BAR” process slide",
+      "prompt": "Search for typical fermentation, roasting, conching, and tempering times and temperatures for single-origin dark chocolate, then design a 16:9 five-stage process slide titled \"BEAN TO BAR\" with rounded photo cards and verified timings and temperatures beneath each stage.",
+      "feature": "8K and real-world grounding",
+      "source_name": "Google Cloud Blog — The ultimate Nano Banana 3 prompting guide",
+      "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+      "source_section": "Prompting frameworks for new capabilities › 7. 8K output and real-world grounding › Search-grounded infographic",
+      "output_images": [
+        "assets/official/cloud-guide-fig14.jpg"
+      ],
+      "output_image_alt": "Figure 14: search-grounded infographic",
+      "prompt_only": false,
+      "input_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "b"
+    },
+    {
+      "id": "G-22",
+      "title": "Summarize a PDF into an executive slide",
+      "prompt": "Summarize the three Q3 growth drivers from this PDF into a clean 16:9 executive slide in #1A73E8 and #1F1F1F.",
+      "feature": "8K and real-world grounding",
+      "source_name": "Google Cloud Blog — The ultimate Nano Banana 3 prompting guide",
+      "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+      "source_section": "Prompting frameworks for new capabilities › 7. 8K output and real-world grounding › Video or PDF",
+      "prompt_only": true,
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "b"
     }
   ]
 }
