@@ -2,7 +2,7 @@
   "description": "Official Google Nano Banana 3 prompts and example cases collected from Google DeepMind, Google Cloud Blog, Gemini API docs, and the Google Gemini cookbook. Single source for the 🏛️ Official Google Examples section of README.md.",
   "model": "Nano Banana 3",
   "collected_at": "2026-12-09",
-  "count": 49,
+  "count": 94,
   "entries": [
     {
       "id": "G-01",
@@ -869,6 +869,783 @@
       "input_images": [],
       "model": "Nano Banana 3",
       "commit_group": "d"
+    },
+    {
+      "id": "G-50",
+      "title": "Photorealistic coral reef with a sea turtle",
+      "prompt": "A photorealistic wide-angle shot of a vibrant coral reef teeming with tropical fish. Crystal-clear turquoise water with sunbeams filtering down from the surface, illuminating a sea turtle gliding gracefully over the coral. Shot from a low perspective with a wide-angle lens. Aspect ratio 16:9.",
+      "feature": "General prompting guide — Photorealistic scenes",
+      "source_name": "Gemini API docs — Nano Banana image generation",
+      "source_url": "https://ai.google.dev/gemini-api/docs/image-generation#1-photorealistic-scenes",
+      "source_section": "Prompting guide and strategies › Prompts for generating images › 1. Photorealistic scenes",
+      "prompt_only": true,
+      "general_prompting_guide": true,
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-51",
+      "title": "Kawaii red panda sticker",
+      "prompt": "A kawaii-style sticker of a happy red panda wearing a tiny bamboo hat. It's munching on a green bamboo leaf. The design features bold, clean outlines, simple cel-shading, and a vibrant color palette. The background must be white.",
+      "feature": "General prompting guide — Stylized illustrations & stickers",
+      "source_name": "Gemini API docs — Nano Banana image generation",
+      "source_url": "https://ai.google.dev/gemini-api/docs/image-generation#2-stylized-illustrations-stickers",
+      "source_section": "Prompting guide and strategies › Prompts for generating images › 2. Stylized illustrations & stickers",
+      "output_images": [
+        "assets/official/g-51-apidocs-1.jpg"
+      ],
+      "output_image_alt": "Output: A kawaii-style sticker of a happy red...",
+      "prompt_only": false,
+      "general_prompting_guide": true,
+      "input_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-52",
+      "title": "“The Daily Grind” coffee shop logo",
+      "prompt": "Create a modern, minimalist logo for a coffee shop called 'The Daily Grind'. The text should be in a clean, bold, sans-serif font. The color scheme is black and white. Put the logo in a circle. Use a coffee bean in a clever way.",
+      "feature": "General prompting guide — Accurate text in images",
+      "source_name": "Gemini API docs — Nano Banana image generation",
+      "source_url": "https://ai.google.dev/gemini-api/docs/image-generation#3-accurate-text-in-images",
+      "source_section": "Prompting guide and strategies › Prompts for generating images › 3. Accurate text in images",
+      "output_images": [
+        "assets/official/g-52-apidocs-1.jpg"
+      ],
+      "output_image_alt": "Output: Create a modern, minimalist logo for a coffee shop called 'The Daily Grind'...",
+      "prompt_only": false,
+      "general_prompting_guide": true,
+      "input_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-53",
+      "title": "Studio product shot of a matte black ceramic mug",
+      "prompt": "A high-resolution, studio-lit product photograph of a minimalist ceramic coffee mug in matte black, presented on a polished concrete surface. The lighting is a three-point softbox setup designed to create soft, diffused highlights and eliminate harsh shadows. The camera angle is a slightly elevated 45-degree shot to showcase its clean lines. Ultra-realistic, with sharp focus on the steam rising from the coffee. Square image.",
+      "feature": "General prompting guide — Product mockups",
+      "source_name": "Gemini API docs — Nano Banana image generation",
+      "source_url": "https://ai.google.dev/gemini-api/docs/image-generation#4-product-mockups-commercial-photography",
+      "source_section": "Prompting guide and strategies › Prompts for generating images › 4. Product mockups & commercial photography",
+      "output_images": [
+        "assets/official/g-53-apidocs-1.jpg"
+      ],
+      "output_image_alt": "Output: A high-resolution, studio-lit product photograph of a minimalist ceramic coffee mug...",
+      "prompt_only": false,
+      "general_prompting_guide": true,
+      "input_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-54",
+      "title": "Minimalist red maple leaf with negative space",
+      "prompt": "A minimalist composition featuring a single, delicate red maple leaf positioned in the bottom-right of the frame. The background is a vast, empty off-white canvas, creating significant negative space for text. Soft, diffused lighting from the top left. Square image.",
+      "feature": "General prompting guide — Minimalist & negative space",
+      "source_name": "Gemini API docs — Nano Banana image generation",
+      "source_url": "https://ai.google.dev/gemini-api/docs/image-generation#5-minimalist-negative-space-design",
+      "source_section": "Prompting guide and strategies › Prompts for generating images › 5. Minimalist & negative space design",
+      "output_images": [
+        "assets/official/g-54-apidocs-1.jpg"
+      ],
+      "output_image_alt": "Output: A minimalist composition featuring a single, delicate red maple leaf...",
+      "prompt_only": false,
+      "general_prompting_guide": true,
+      "input_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-55",
+      "title": "3-panel noir comic from a character image",
+      "prompt": "Make a 3 panel comic in a gritty, noir art style with high-contrast black and white inks. Put the character in a humurous scene.",
+      "feature": "General prompting guide — Sequential art",
+      "source_name": "Gemini API docs — Nano Banana image generation",
+      "source_url": "https://ai.google.dev/gemini-api/docs/image-generation#6-sequential-art-comic-panel-storyboard",
+      "source_section": "Prompting guide and strategies › Prompts for generating images › 6. Sequential art (Comic panel / Storyboard)",
+      "input_images": [
+        "assets/official/g-55-apidocs-1.jpg"
+      ],
+      "output_images": [
+        "assets/official/g-55-apidocs-2.jpg"
+      ],
+      "output_image_alt": "Input: Input image / Output: Make a 3 panel comic in a gritty, noir art style...",
+      "prompt_only": false,
+      "general_prompting_guide": true,
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-56",
+      "title": "Search-grounded Arsenal Champions League graphic",
+      "prompt": "Make a simple but stylish graphic of last night's Arsenal game in the Champion's League",
+      "feature": "General prompting guide — Grounding with Google Search",
+      "source_name": "Gemini API docs — Nano Banana image generation",
+      "source_url": "https://ai.google.dev/gemini-api/docs/image-generation#grounding-with-search",
+      "source_section": "Prompting guide and strategies › Prompts for generating images › 7. Grounding with Google Search",
+      "output_images": [
+        "assets/official/g-56-apidocs-1.jpg"
+      ],
+      "output_image_alt": "Output: AI-generated graphic of an Arsenal football score",
+      "prompt_only": false,
+      "general_prompting_guide": true,
+      "input_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-57",
+      "title": "Add a knitted wizard hat to a cat photo",
+      "prompt": "Using the provided image of my cat, please add a small, knitted wizard hat on its head. Make it look like it's sitting comfortably and not falling off.",
+      "feature": "General prompting guide — Adding and removing elements",
+      "source_name": "Gemini API docs — Nano Banana image generation",
+      "source_url": "https://ai.google.dev/gemini-api/docs/image-generation#1-adding-and-removing-elements",
+      "source_section": "Prompting guide and strategies › Prompts for editing images › 1. Adding and removing elements",
+      "input_images": [
+        "assets/official/g-57-apidocs-1.jpg"
+      ],
+      "output_images": [
+        "assets/official/g-57-apidocs-2.jpg"
+      ],
+      "output_image_alt": "Input: A photorealistic picture of a fluffy ginger cat... / Output: Using the provided image of my cat, please add a small, knitted wizard",
+      "prompt_only": false,
+      "general_prompting_guide": true,
+      "notes": [
+        "The “Prompt” tab on the same page shows a slightly different wording: “Using the provided image of my cat, please add a small, knitted wizard hat on its head. Make it look like it's sitting comfortably and matches the soft lighting of the photo.”"
+      ],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-58",
+      "title": "Inpainting: blue sofa to brown leather chesterfield",
+      "prompt": "Using the provided image of a living room, change only the blue sofa to be a vintage, brown leather chesterfield sofa. Keep the rest of the room, including the pillows on the sofa and the lighting, unchanged.",
+      "feature": "General prompting guide — Inpainting",
+      "source_name": "Gemini API docs — Nano Banana image generation",
+      "source_url": "https://ai.google.dev/gemini-api/docs/image-generation#2-inpainting-semantic-masking",
+      "source_section": "Prompting guide and strategies › Prompts for editing images › 2. Inpainting (Semantic masking)",
+      "input_images": [
+        "assets/official/g-58-apidocs-1.jpg"
+      ],
+      "output_images": [
+        "assets/official/g-58-apidocs-2.jpg"
+      ],
+      "output_image_alt": "Input: A wide shot of a modern, well-lit living room... / Output: Using the provided image of a living room, change only the blue sofa to be a",
+      "prompt_only": false,
+      "general_prompting_guide": true,
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-59",
+      "title": "Style transfer: city street in Van Gogh “Starry Night” style",
+      "prompt": "Transform the provided photograph of a modern city street at night into the artistic style of Vincent van Gogh's 'Starry Night'. Preserve the original composition of buildings and cars, but render all elements with swirling, impasto brushstrokes and a dramatic palette of deep blues and bright yellows.",
+      "feature": "General prompting guide — Style transfer",
+      "source_name": "Gemini API docs — Nano Banana image generation",
+      "source_url": "https://ai.google.dev/gemini-api/docs/image-generation#3-style-transfer",
+      "source_section": "Prompting guide and strategies › Prompts for editing images › 3. Style transfer",
+      "input_images": [
+        "assets/official/g-59-apidocs-1.jpg"
+      ],
+      "output_images": [
+        "assets/official/g-59-apidocs-2.jpg"
+      ],
+      "output_image_alt": "Input: A photorealistic, high-resolution photograph of a busy city street... / Output: Transform the provided photograph of a modern city street at night...",
+      "prompt_only": false,
+      "general_prompting_guide": true,
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-60",
+      "title": "Combine a dress image and a model image",
+      "prompt": "Create a professional e-commerce fashion photo. Take the blue floral dress from the first image and let the woman from the second image wear it. Generate a realistic, full-body shot of the woman wearing the dress, with the lighting and shadows adjusted to match the outdoor environment.",
+      "feature": "General prompting guide — Advanced composition",
+      "source_name": "Gemini API docs — Nano Banana image generation",
+      "source_url": "https://ai.google.dev/gemini-api/docs/image-generation#4-advanced-composition-combining-multiple-images",
+      "source_section": "Prompting guide and strategies › Prompts for editing images › 4. Advanced composition: Combining multiple images",
+      "input_images": [
+        "assets/official/g-60-apidocs-1.jpg",
+        "assets/official/g-60-apidocs-2.jpg"
+      ],
+      "output_images": [
+        "assets/official/g-60-apidocs-3.jpg"
+      ],
+      "output_image_alt": "Input 1: A blue floral summer dress on a neutral background / Input 2: Full-body shot of a woman with her hair in a bun... / Output: A woman wearing a blue floral summer dress in an outdoor setting",
+      "prompt_only": false,
+      "general_prompting_guide": true,
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-61",
+      "title": "Put a logo on a T-shirt, preserving the face",
+      "prompt": "Take the first image of the woman with brown hair, blue eyes, and a neutral expression. Add the logo from the second image onto her black t-shirt. Ensure the woman's face and features remain completely unchanged. The logo should look like it's naturally printed on the fabric, following the folds of the shirt.",
+      "feature": "General prompting guide — Detail preservation",
+      "source_name": "Gemini API docs — Nano Banana image generation",
+      "source_url": "https://ai.google.dev/gemini-api/docs/image-generation#5-high-fidelity-detail-preservation",
+      "source_section": "Prompting guide and strategies › Prompts for editing images › 5. High-fidelity detail preservation",
+      "input_images": [
+        "assets/official/g-61-apidocs-1.jpg",
+        "assets/official/g-61-apidocs-2.jpg"
+      ],
+      "output_images": [
+        "assets/official/g-61-apidocs-3.jpg"
+      ],
+      "output_image_alt": "Input 1: A professional headshot of a woman with brown hair and blue eyes... / Input 2: Modern brand identifier with letters G and A / Output: Take the first image of the woman with brown hair, blue eyes, and a neutral",
+      "prompt_only": false,
+      "general_prompting_guide": true,
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-62",
+      "title": "Pencil sketch of a car to a polished concept-car photo",
+      "prompt": "Turn this rough pencil sketch of a futuristic car into a polished photo of the finished concept car in a showroom. Keep the sleek lines and low profile from the sketch but add metallic blue paint and neon rim lighting.",
+      "feature": "General prompting guide — Bring something to life",
+      "source_name": "Gemini API docs — Nano Banana image generation",
+      "source_url": "https://ai.google.dev/gemini-api/docs/image-generation#6-bring-something-to-life",
+      "source_section": "Prompting guide and strategies › Prompts for editing images › 6. Bring something to life",
+      "input_images": [
+        "assets/official/g-62-apidocs-1.jpg"
+      ],
+      "output_images": [
+        "assets/official/g-62-apidocs-2.jpg"
+      ],
+      "output_image_alt": "Input: Rough sketch of a car / Output: Polished photo of a car",
+      "prompt_only": false,
+      "general_prompting_guide": true,
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-63",
+      "title": "Character consistency: profile view of a man",
+      "prompt": "A studio portrait of this man against white, in profile looking right",
+      "feature": "General prompting guide — Character consistency",
+      "source_name": "Gemini API docs — Nano Banana image generation",
+      "source_url": "https://ai.google.dev/gemini-api/docs/image-generation#7-character-consistency-360-view",
+      "source_section": "Prompting guide and strategies › Prompts for editing images › 7. Character consistency: 360 view",
+      "input_images": [
+        "assets/official/g-63-apidocs-1.jpg"
+      ],
+      "output_images": [
+        "assets/official/g-63-apidocs-2.jpg",
+        "assets/official/g-63-apidocs-3.jpg"
+      ],
+      "output_image_alt": "Input: Original image / Output 1: Man in white glasses looking right / Output 2: Man in white glasses looking forward",
+      "prompt_only": false,
+      "general_prompting_guide": true,
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-64",
+      "title": "Siamese cat with mismatched eyes",
+      "prompt": "Create a photorealistic image of a siamese cat with a green left eye and a blue right one and red patches on his face and a black and pink nose",
+      "feature": "Basic text-to-image",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Generate images › Basic text-to-image generation",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-65",
+      "title": "Side-scroller forest scene generated directly as 3 layers",
+      "prompt": "Generate a stylized 16:9 2D side-scroller forest scene directly as 3 separate full-canvas registered layers aligned to the exact same horizon and scale: (1) the distant pastel sunset sky and misty mountain silhouettes as an opaque background, (2) midground pine trees and a wooden bridge isolated on a transparent background, and (3) foreground glowing mushrooms and grass silhouettes along the bottom edge on a transparent background.",
+      "feature": "Multi-layer generation",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Generate images › Multi-layer generation and editable layered SVG › Multi-layer raster generation (PNG layers)",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-66",
+      "title": "Da Vinci-style Monarch butterfly (resolution settings)",
+      "prompt": "Da Vinci style anatomical sketch of a dissected Monarch butterfly on textured parchment with crisp botanical notes in English.",
+      "feature": "Resolution 1K–8K",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Generate images › Resolution (1K, 2K, 4K, 8K) and aspect ratios",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "duplicate_note": "Variant of G-49 (Gemini API docs), wording slightly different",
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-67",
+      "title": "Alpine cabin: 1K draft, refine, then direct 4K upscale",
+      "prompt": "A cozy alpine A-frame cabin at twilight with warm glowing windows and snow-covered pines, crisp architectural photography.",
+      "turns": [
+        {
+          "turn": 1,
+          "prompt": "A cozy alpine A-frame cabin at twilight with warm glowing windows and snow-covered pines, crisp architectural photography."
+        },
+        {
+          "turn": 2,
+          "prompt": "Add a gentle trail of chimney smoke and faint aurora light in the sky."
+        }
+      ],
+      "feature": "Direct upscaling",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Generate images › Direct upscaling",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-68",
+      "title": "Futuristic city inside a glass bottle (thinking levels)",
+      "prompt": "A futuristic city built inside a giant glass bottle floating in space",
+      "feature": "Thinking levels",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Generate images › Thinking levels and grounding with Google Search › Thinking levels",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "duplicate_note": "Also appears in the Gemini API docs “Controlling thinking levels” section",
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-69",
+      "title": "Search-grounded 5-day Tokyo weather chart",
+      "prompt": "Visualize the current weather forecast for the next 5 days in Tokyo as a clean, modern weather chart. Add visual icons for each day.",
+      "feature": "Search grounding",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Generate images › Thinking levels and grounding with Google Search › Grounding with Google Search (Web and Image Search)",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-70",
+      "title": "Scientific illustration of a polychaete worm on coral",
+      "prompt": "A detailed scientific illustration of a Timarete thelxione polychaete worm resting on coral",
+      "feature": "Image search grounding",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Generate images › Thinking levels and grounding with Google Search › Grounding with Google Search (Web and Image Search)",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-71",
+      "title": "Toy fox figurine: three-turn conversational edit",
+      "prompt": "Create an image of a plastic toy fox figurine in a kid's bedroom, on the floor next to wooden blocks",
+      "turns": [
+        {
+          "turn": 1,
+          "prompt": "Create an image of a plastic toy fox figurine in a kid's bedroom, on the floor next to wooden blocks"
+        },
+        {
+          "turn": 2,
+          "prompt": "Add a blue planet on the figurine's helmet or hat (add one if needed)"
+        },
+        {
+          "turn": 3,
+          "prompt": "Move that figurine to a tropical beach at sunset in a wide panoramic shot"
+        }
+      ],
+      "feature": "Multi-turn editing",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Edit images › Multi-turn conversational editing",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-72",
+      "title": "Einstein infographic in Spanish, then translated to Japanese",
+      "prompt": "Make an infographic explaining Einstein's theory of General Relativity suitable for a 6th grader in Spanish",
+      "turns": [
+        {
+          "turn": 1,
+          "prompt": "Make an infographic explaining Einstein's theory of General Relativity suitable for a 6th grader in Spanish"
+        },
+        {
+          "turn": 2,
+          "prompt": "Translate this infographic into Japanese, keeping everything else the same"
+        }
+      ],
+      "feature": "Multilingual text editing",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Edit images › Multi-turn conversational editing › Multilingual text editing and translation",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-73",
+      "title": "Edit a transparent compass: verdigris copper with gold rivets",
+      "prompt": "Turn the brass into weathered verdigris copper with subtle gold rivets around the bezel. Keep the original silhouette and transparency intact.",
+      "feature": "Transparent image editing",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Edit images › Multi-turn conversational editing › Edit transparent images without losing alpha",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "duplicate_note": "Variant of G-34 (Gemini API docs), wording slightly different",
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-74",
+      "title": "Toy candy car blending two images",
+      "prompt": "Create a cute toy candy car combining the style and elements of these two images",
+      "feature": "Multi-image blending",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Edit images › Multi-image blending, style, and character consistency",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-75",
+      "title": "Marketing photoshoot of items on a wooden table",
+      "prompt": "Create a marketing photoshoot of these items arranged on a modern minimalist wooden table. Focus on the items and replace backgrounds.",
+      "feature": "Multi-image blending",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Edit images › Multi-image blending, style, and character consistency",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-76",
+      "title": "Hard mask edit: car to vintage red convertible",
+      "prompt": "Replace the car inside the masked area with a vintage red convertible sports car, matching the scene lighting.",
+      "feature": "Hard mask editing",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Edit images › Hard mask-based editing",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-77",
+      "title": "Extract only the car onto transparency",
+      "prompt": "Segment and extract only the car onto a transparent background. Keep the car at its original canvas position, scale, lighting, and edge detail. Remove the background and ground shadows.",
+      "feature": "Object extraction",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Understand and extract from images › Object extraction and segmentation",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-78",
+      "title": "Extract 3 candy objects as centered cutouts",
+      "prompt": "Extract these 3 objects into 3 separate centered transparent RGBA cutouts: (1) the colorful swirl lollipop in its white ceramic holder, (2) the green gummy bear, and (3) the gold-wrapped dark chocolate piece. Remove the wooden table background and loose sugar crumbs.",
+      "feature": "Object extraction",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Understand and extract from images › Object extraction and segmentation",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-79",
+      "title": "Red-box markup: extract the marked object",
+      "prompt": "Image 1 is the clean original photo. Image 2 draws a red box around the target object. Extract only the object marked inside the red box from Image 1 onto a clean transparent background with zero red outline.",
+      "feature": "Object extraction",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Understand and extract from images › Object extraction and segmentation",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "duplicate_note": "Variant of G-40 (Gemini API docs), wording slightly different",
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-80",
+      "title": "KYOTO travel poster (source image for decomposition)",
+      "prompt": "A stylized Japanese travel poster in 3:4 aspect ratio showing: a soft pink cherry-blossom sky and distant misty mountains in the background, a bright vermilion torii gate in the midground, a calico cat sitting next to a stone lantern in the lower foreground, and bold cream lettering reading 'KYOTO' at the top.",
+      "feature": "Layer decomposition",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Understand and extract from images › Decompose an existing photo into transparent layers",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-81",
+      "title": "Sprite sheet: 3x3 jumping animation grid",
+      "prompt": "Sprite sheet of a jumping illustration, 3x3 grid, white background, sequence,\nframe-by-frame animation, square aspect ratio.",
+      "feature": "Prompt recipe: sprites",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Prompt recipes and examples › Sprites",
+      "output_images": [
+        "assets/official/g-81-cookbook-sprite.jpg"
+      ],
+      "output_image_alt": "Example sprite-sheet grid shown in the cookbook",
+      "prompt_only": false,
+      "cookbook_recipe": true,
+      "input_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-82",
+      "title": "Vintage movie poster from a video",
+      "prompt": "Generate a vintage movie poster inspired by the scenes in this video",
+      "feature": "Prompt recipe: video-to-image",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Prompt recipes and examples › Video-to-image generation",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-83",
+      "title": "How to bake macarons (interleaved text and images)",
+      "prompt": "Show me how to bake macarons with images",
+      "feature": "Prompt recipe: visual story",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Prompt recipes and examples › Visual stories (interleaved text and images)",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-84",
+      "title": "Back to the 80s",
+      "prompt": "Create a photograph of the person in this image as if they were living in the 1980s.\nThe photograph should capture the distinct fashion, hairstyles, and atmosphere.",
+      "feature": "Prompt recipe",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Prompt recipes and examples › Back to the 80s",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-85",
+      "title": "Mini-figurine on a desk",
+      "prompt": "Create a 1/7 scale commercialized figurine of the characters in the picture.\nThe figurine is placed on a computer desk with a round transparent acrylic base.\nNext to the screen is a collectible packaging box with flat illustrations.",
+      "feature": "Prompt recipe",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Prompt recipes and examples › Mini-figurine",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-86",
+      "title": "Pop Art sticker",
+      "prompt": "Create a single sticker in the distinct Pop Art style.\nThe image should feature bold, thick black outlines around all figures and text.\nUtilize a limited, flat color palette characteristic of 1960s comic books.",
+      "feature": "Prompt recipe",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Prompt recipes and examples › Stickers",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-87",
+      "title": "60s fashion editorial fusion",
+      "prompt": "Combine everything in these images to create a 60s inspired fashion editorial photoshoot.",
+      "feature": "Prompt recipe",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Prompt recipes and examples › Multi-image fusion",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-88",
+      "title": "Colorize and restore a photograph",
+      "prompt": "Restore and colorize this photograph, adding natural, realistic colors and atmospheric lighting.",
+      "feature": "Prompt recipe",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Prompt recipes and examples › Colorize and restore images",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-89",
+      "title": "Google Map: view from the red arrow",
+      "prompt": "Show me what you see from the red arrow perspective looking towards the landmark.",
+      "feature": "Prompt recipe",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Prompt recipes and examples › Google Map transformation",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-90",
+      "title": "Isometric landmark in retro game style",
+      "prompt": "Take this location and make the landmark an isometric image (building only), in retro game style.",
+      "feature": "Prompt recipe",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Prompt recipes and examples › Isometric landmark",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-91",
+      "title": "Search-grounded isometric pixel art of Tokyo Skytree",
+      "prompt": "Search the web for the Tokyo Skytree observation deck and surrounding riverfront,\nthen generate an isometric detailed pixel art illustration of the landmark.",
+      "feature": "Prompt recipe",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Prompt recipes and examples › Search-grounded pixel art",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-92",
+      "title": "Sonnets infographic with a banana sonnet",
+      "prompt": "Show me an infographic about how sonnets work, using a sonnet about bananas written in it,\nalong with a lengthy literary analysis of the poem. Good vintage aesthetics.",
+      "feature": "Prompt recipe",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Prompt recipes and examples › Text-heavy images",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-93",
+      "title": "Broadway theater program",
+      "prompt": "A photo of a program for the Broadway show about TCG players on a nice theater seat,\nprofessional and glossy, showing the cover and a page with the stage.",
+      "feature": "Prompt recipe",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Prompt recipes and examples › Theater program",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
+    },
+    {
+      "id": "G-94",
+      "title": "“This is fine” meme in papier-mâché",
+      "prompt": "There's a very famous meme about a dog in a room on fire saying 'this is fine'.\nCan you create a detailed handcrafted papier-mâché version of this scene?",
+      "feature": "Prompt recipe",
+      "source_name": "Google Gemini cookbook — Get Started with Nano Banana",
+      "source_url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_Started_Nano_Banana.ipynb",
+      "source_section": "Prompt recipes and examples › Famous meme restyling",
+      "prompt_only": true,
+      "cookbook_recipe": true,
+      "input_images": [],
+      "output_images": [],
+      "model": "Nano Banana 3",
+      "commit_group": "e"
     }
   ]
 }
